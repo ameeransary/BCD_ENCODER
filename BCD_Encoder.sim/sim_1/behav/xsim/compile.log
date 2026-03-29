@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivado/BCD_Encoder/BCD_Encoder.srcs/sources_1/new/BCD_Encoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module BCD_SYNC_COUNTER
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivado/BCD_Encoder/BCD_Encoder.srcs/sim_1/new/BCD_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module BCD_SYNC_COUNTER_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Vivado/BCD_Encoder/BCD_Encoder.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

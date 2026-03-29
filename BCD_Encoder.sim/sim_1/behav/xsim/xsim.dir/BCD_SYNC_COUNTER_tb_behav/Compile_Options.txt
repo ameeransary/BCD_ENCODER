@@ -1,0 +1,1 @@
+-wto "f856ee9295764229a20214841c16c322" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "BCD_SYNC_COUNTER_tb_behav" "xil_defaultlib.BCD_SYNC_COUNTER_tb" "xil_defaultlib.glbl" -log "elaborate.log" 
